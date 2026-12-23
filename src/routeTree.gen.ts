@@ -13,6 +13,8 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as CenikRouteImport } from './routes/cenik'
 import { Route as KarieraRouteImport } from './routes/kariera'
 import { Route as KontaktRouteImport } from './routes/kontakt'
+import { Route as ObchodniPodminkyRouteImport } from './routes/obchodni-podminky'
+import { Route as OchranaOsobnichUdajuRouteImport } from './routes/ochrana-osobnich-udaju'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as SluzbyRouteImport } from './routes/sluzby'
 import { Route as VozovyParkRouteImport } from './routes/vozovy-park'
@@ -37,6 +39,16 @@ const KontaktRoute = KontaktRouteImport.update({
   path: '/kontakt',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ObchodniPodminkyRoute = ObchodniPodminkyRouteImport.update({
+  id: '/obchodni-podminky',
+  path: '/obchodni-podminky',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const OchranaOsobnichUdajuRoute = OchranaOsobnichUdajuRouteImport.update({
+  id: '/ochrana-osobnich-udaju',
+  path: '/ochrana-osobnich-udaju',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
   id: '/sitemap.xml',
   path: '/sitemap.xml',
@@ -58,6 +70,8 @@ export interface FileRoutesByFullPath {
   '/cenik': typeof CenikRoute
   '/kariera': typeof KarieraRoute
   '/kontakt': typeof KontaktRoute
+  '/obchodni-podminky': typeof ObchodniPodminkyRoute
+  '/ochrana-osobnich-udaju': typeof OchranaOsobnichUdajuRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/sluzby': typeof SluzbyRoute
   '/vozovy-park': typeof VozovyParkRoute
@@ -67,6 +81,8 @@ export interface FileRoutesByTo {
   '/cenik': typeof CenikRoute
   '/kariera': typeof KarieraRoute
   '/kontakt': typeof KontaktRoute
+  '/obchodni-podminky': typeof ObchodniPodminkyRoute
+  '/ochrana-osobnich-udaju': typeof OchranaOsobnichUdajuRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/sluzby': typeof SluzbyRoute
   '/vozovy-park': typeof VozovyParkRoute
@@ -77,6 +93,8 @@ export interface FileRoutesById {
   '/cenik': typeof CenikRoute
   '/kariera': typeof KarieraRoute
   '/kontakt': typeof KontaktRoute
+  '/obchodni-podminky': typeof ObchodniPodminkyRoute
+  '/ochrana-osobnich-udaju': typeof OchranaOsobnichUdajuRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/sluzby': typeof SluzbyRoute
   '/vozovy-park': typeof VozovyParkRoute
@@ -88,6 +106,8 @@ export interface FileRouteTypes {
     | '/cenik'
     | '/kariera'
     | '/kontakt'
+    | '/obchodni-podminky'
+    | '/ochrana-osobnich-udaju'
     | '/sitemap.xml'
     | '/sluzby'
     | '/vozovy-park'
@@ -97,6 +117,8 @@ export interface FileRouteTypes {
     | '/cenik'
     | '/kariera'
     | '/kontakt'
+    | '/obchodni-podminky'
+    | '/ochrana-osobnich-udaju'
     | '/sitemap.xml'
     | '/sluzby'
     | '/vozovy-park'
@@ -106,6 +128,8 @@ export interface FileRouteTypes {
     | '/cenik'
     | '/kariera'
     | '/kontakt'
+    | '/obchodni-podminky'
+    | '/ochrana-osobnich-udaju'
     | '/sitemap.xml'
     | '/sluzby'
     | '/vozovy-park'
@@ -116,6 +140,8 @@ export interface RootRouteChildren {
   CenikRoute: typeof CenikRoute
   KarieraRoute: typeof KarieraRoute
   KontaktRoute: typeof KontaktRoute
+  ObchodniPodminkyRoute: typeof ObchodniPodminkyRoute
+  OchranaOsobnichUdajuRoute: typeof OchranaOsobnichUdajuRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   SluzbyRoute: typeof SluzbyRoute
   VozovyParkRoute: typeof VozovyParkRoute
@@ -151,6 +177,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof KontaktRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/obchodni-podminky': {
+      id: '/obchodni-podminky'
+      path: '/obchodni-podminky'
+      fullPath: '/obchodni-podminky'
+      preLoaderRoute: typeof ObchodniPodminkyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ochrana-osobnich-udaju': {
+      id: '/ochrana-osobnich-udaju'
+      path: '/ochrana-osobnich-udaju'
+      fullPath: '/ochrana-osobnich-udaju'
+      preLoaderRoute: typeof OchranaOsobnichUdajuRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/sitemap.xml': {
       id: '/sitemap.xml'
       path: '/sitemap.xml'
@@ -180,6 +220,8 @@ const rootRouteChildren: RootRouteChildren = {
   CenikRoute: CenikRoute,
   KarieraRoute: KarieraRoute,
   KontaktRoute: KontaktRoute,
+  ObchodniPodminkyRoute: ObchodniPodminkyRoute,
+  OchranaOsobnichUdajuRoute: OchranaOsobnichUdajuRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
   SluzbyRoute: SluzbyRoute,
   VozovyParkRoute: VozovyParkRoute,
