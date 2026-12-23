@@ -9,37 +9,17 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
-import { Route as VozovyParkRouteImport } from './routes/vozovy-park'
-import { Route as SluzbyRouteImport } from './routes/sluzby'
-import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
-import { Route as KontaktRouteImport } from './routes/kontakt'
-import { Route as KarieraRouteImport } from './routes/kariera'
-import { Route as CenikRouteImport } from './routes/cenik'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as CenikRouteImport } from './routes/cenik'
+import { Route as KarieraRouteImport } from './routes/kariera'
+import { Route as KontaktRouteImport } from './routes/kontakt'
+import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
+import { Route as SluzbyRouteImport } from './routes/sluzby'
+import { Route as VozovyParkRouteImport } from './routes/vozovy-park'
 
-const VozovyParkRoute = VozovyParkRouteImport.update({
-  id: '/vozovy-park',
-  path: '/vozovy-park',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const SluzbyRoute = SluzbyRouteImport.update({
-  id: '/sluzby',
-  path: '/sluzby',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
-  id: '/sitemap.xml',
-  path: '/sitemap.xml',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const KontaktRoute = KontaktRouteImport.update({
-  id: '/kontakt',
-  path: '/kontakt',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const KarieraRoute = KarieraRouteImport.update({
-  id: '/kariera',
-  path: '/kariera',
+const IndexRoute = IndexRouteImport.update({
+  id: '/',
+  path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
 const CenikRoute = CenikRouteImport.update({
@@ -47,9 +27,29 @@ const CenikRoute = CenikRouteImport.update({
   path: '/cenik',
   getParentRoute: () => rootRouteImport,
 } as any)
-const IndexRoute = IndexRouteImport.update({
-  id: '/',
-  path: '/',
+const KarieraRoute = KarieraRouteImport.update({
+  id: '/kariera',
+  path: '/kariera',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const KontaktRoute = KontaktRouteImport.update({
+  id: '/kontakt',
+  path: '/kontakt',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
+  id: '/sitemap.xml',
+  path: '/sitemap.xml',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SluzbyRoute = SluzbyRouteImport.update({
+  id: '/sluzby',
+  path: '/sluzby',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const VozovyParkRoute = VozovyParkRouteImport.update({
+  id: '/vozovy-park',
+  path: '/vozovy-park',
   getParentRoute: () => rootRouteImport,
 } as any)
 
@@ -123,39 +123,11 @@ export interface RootRouteChildren {
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
-    '/vozovy-park': {
-      id: '/vozovy-park'
-      path: '/vozovy-park'
-      fullPath: '/vozovy-park'
-      preLoaderRoute: typeof VozovyParkRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/sluzby': {
-      id: '/sluzby'
-      path: '/sluzby'
-      fullPath: '/sluzby'
-      preLoaderRoute: typeof SluzbyRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/sitemap.xml': {
-      id: '/sitemap.xml'
-      path: '/sitemap.xml'
-      fullPath: '/sitemap.xml'
-      preLoaderRoute: typeof SitemapDotxmlRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/kontakt': {
-      id: '/kontakt'
-      path: '/kontakt'
-      fullPath: '/kontakt'
-      preLoaderRoute: typeof KontaktRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/kariera': {
-      id: '/kariera'
-      path: '/kariera'
-      fullPath: '/kariera'
-      preLoaderRoute: typeof KarieraRouteImport
+    '/': {
+      id: '/'
+      path: '/'
+      fullPath: '/'
+      preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/cenik': {
@@ -165,11 +137,39 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof CenikRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/': {
-      id: '/'
-      path: '/'
-      fullPath: '/'
-      preLoaderRoute: typeof IndexRouteImport
+    '/kariera': {
+      id: '/kariera'
+      path: '/kariera'
+      fullPath: '/kariera'
+      preLoaderRoute: typeof KarieraRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/kontakt': {
+      id: '/kontakt'
+      path: '/kontakt'
+      fullPath: '/kontakt'
+      preLoaderRoute: typeof KontaktRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sitemap.xml': {
+      id: '/sitemap.xml'
+      path: '/sitemap.xml'
+      fullPath: '/sitemap.xml'
+      preLoaderRoute: typeof SitemapDotxmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sluzby': {
+      id: '/sluzby'
+      path: '/sluzby'
+      fullPath: '/sluzby'
+      preLoaderRoute: typeof SluzbyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/vozovy-park': {
+      id: '/vozovy-park'
+      path: '/vozovy-park'
+      fullPath: '/vozovy-park'
+      preLoaderRoute: typeof VozovyParkRouteImport
       parentRoute: typeof rootRouteImport
     }
   }

@@ -72,7 +72,7 @@ export function Footer() {
         </div>
       </div>
       <div className="mx-auto mt-12 flex max-w-7xl justify-between border-t border-border pt-8 text-xs text-muted-foreground">
-        <span>© {new Date().getFullYear()} {company.name} Všechna práva vyhrazena.</span>
+        <span>© 2015 - 2026 PM Servis Eva Morávková - Všechna práva vyhrazena</span>
         <span className="hidden italic md:inline">Cestujte s námi bezpečně a pohodlně.</span>
       </div>
     </footer>
