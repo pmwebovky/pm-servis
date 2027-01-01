@@ -675,7 +675,7 @@ function TermsPage() {
           </a>
           .
         </p>
-        <p>19.6. Tyto obchodní podmínky nabývají platnosti a účinnosti dne 16. ledna 2027.</p>
+        <p>19.6. Tyto obchodní podmínky nabývají platnosti a účinnosti dne 1. ledna 2027.</p>
       </section>
 
       <section>
