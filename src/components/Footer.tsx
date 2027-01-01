@@ -72,7 +72,7 @@ export function Footer() {
         </div>
       </div>
       <div className="mx-auto mt-12 flex max-w-7xl flex-col justify-between gap-4 border-t border-border pt-8 text-xs text-muted-foreground md:flex-row md:items-center">
-        <span>© 2015 - 2026 PM-servis Eva Morávková - Všechna práva vyhrazena</span>
+        <span>© 2015 - 2027 PM-servis Eva Morávková - Všechna práva vyhrazena</span>
         <nav aria-label="Právní informace" className="flex flex-wrap items-center gap-2 md:justify-end">
           <Link to="/obchodni-podminky" className="transition-colors hover:text-gold focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold">
             Obchodní podmínky
